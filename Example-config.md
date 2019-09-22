@@ -19,7 +19,7 @@ This is a sample of what config for the Cotton Resources materials would look li
   "brass": {
     "color": "#ffffbe3a",
     "material": "#c:brass_ingot",
-    "block_material": "#c:brass_block:,
+    "block_material": "#c:brass_block",
     "enchantability": 16,
     "tool_durability": 400,
     "mining_level": 2,
