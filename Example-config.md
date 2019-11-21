@@ -33,7 +33,7 @@ This is a sample of what config for the Cotton Resources materials would look li
   "cobalt": {
     "color": "#ff1d41c4",
     "material": "#c:cobalt_ingot",
-    "material": "#c:cobalt_block",
+    "nlock_material": "#c:cobalt_block",
     "enchantability": 16,
     "tool_durability": 800,
     "mining_level": 3,
@@ -187,7 +187,7 @@ This is a sample of what config for the Cotton Resources materials would look li
   "tin": {
     "color": "#ff6592dd",
     "material": "#c:tin_ingot",
-    "block_material": "#c:tin_block"
+    "block_material": "#c:tin_block",
     "enchantability": 16,
     "tool_durability": 290,
     "mining_level": 1,
