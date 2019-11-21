@@ -3,7 +3,7 @@ This is a sample of what config for the Cotton Resources materials would look li
 ```json5
 {
   "aluminum": {
-    "color": "#fff9b9b9",
+    "color": "#f9b9b9",
     "material": "#c:aluminum_ingot",
     "block_material": "#c:aluminum_block",
     "enchantability": 16,
@@ -17,7 +17,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "brass": {
-    "color": "#ffffbe3a",
+    "color": "#ffbe3a",
     "material": "#c:brass_ingot",
     "block_material": "#c:brass_block",
     "enchantability": 16,
@@ -31,7 +31,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "cobalt": {
-    "color": "#ff1d41c4",
+    "color": "#1d41c4",
     "material": "#c:cobalt_ingot",
     "nlock_material": "#c:cobalt_block",
     "enchantability": 16,
@@ -45,7 +45,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "copper": {
-    "color": "#ffc35d12",
+    "color": "#c35d12",
     "material": "#c:copper_ingot",
     "block_material": "#c:copper_block",
     "enchantability": 12,
@@ -59,7 +59,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "electrum": {
-    "color": "#ffffe86d",
+    "color": "#ffe86d",
     "material": "#c:electrum_ingot",
     "block_material": "#c:electrum_block",
     "enchantability": 16,
@@ -73,7 +73,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "iridium": {
-    "color": "#ff80e0c2",
+    "color": "#80e0c2",
     "material": "#c:iridium_ingot",
     "block_material": "#c:iridium_block",
     "enchantability": 22,
@@ -87,7 +87,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "lead": {
-    "color": "#ff64536d",
+    "color": "#64536d",
     "material": "#c:lead_ingot",
     "block_material": "#c:lead_block",
     "enchantability": 20,
@@ -101,7 +101,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_gold"
   },
   "mercury": {
-    "color": "#ffff0000",
+    "color": "#ff0000",
     "material": "#c:mercury",
     //block material is optional!
     "enchantability": 10,
@@ -115,7 +115,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_chain"
   },
   "osmium": {
-    "color": "#ffafc0ed",
+    "color": "#afc0ed",
     "material": "#c:osmium_ingot",
     "block_material": "#c:osmium_block",
     "enchantability": 16,
@@ -129,7 +129,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "palladium": {
-    "color": "#ffc3a5d2",
+    "color": "#c3a5d2",
     "material": "#c:palladium_ingot",
     "block_material": "#c:palladium_block",
     "enchantability": 16,
@@ -143,7 +143,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "platinum": {
-    "color": "#ffffffff",
+    "color": "#ffffff",
     "material": "#c:platinum_ingot",
     "block_material": "#c:platinum_block",
     "enchantability": 16,
@@ -157,7 +157,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "silver": {
-    "color": "#ff96b2ff",
+    "color": "#96b2ff",
     "material": "#c:silver_ingot",
     "block_material": "#c:silver_block",
     "enchantability": 25,
@@ -171,7 +171,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_gold"
   },
   "steel": {
-    "color": "#ff464a57",
+    "color": "#464a57",
     "material": "#c:steel_ingot",
     "block_material": "#c:steel_block",
     "enchantability": 10,
@@ -185,7 +185,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron",
   },
   "tin": {
-    "color": "#ff6592dd",
+    "color": "#6592dd",
     "material": "#c:tin_ingot",
     "block_material": "#c:tin_block",
     "enchantability": 16,
@@ -199,7 +199,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "titanium": {
-    "color": "#ff6c6c6c",
+    "color": "#6c6c6c",
     "material": "#c:titanium_ingot",
     "block_material": "#c:titanium_block",
     "enchantability": 14,
@@ -213,7 +213,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "tungsten": {
-    "color": "#ff31374a",
+    "color": "#31374a",
     "material": "#c:tungsten_ingot",
     "block_material": "#c:tungsten_block",
     "enchantability": 16,
@@ -227,7 +227,7 @@ This is a sample of what config for the Cotton Resources materials would look li
     "equip_sound": "minecraft:item.armor.equip_iron"
   },
   "zinc": {
-    "color": "#ff839c94",
+    "color": "#839c94",
     "material": "#c:zinc_ingot",
     "block_material": "#c:zinc_block",
     "enchantability": 16,
